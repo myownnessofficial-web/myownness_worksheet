@@ -43,6 +43,7 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;background:var(--hl);padd
 .handle img{width:30px;height:30px;border-radius:50%;object-fit:cover;border:1px solid var(--line);background:#fff}
 .notice{margin:14px 0 0}
 .big{font-size:18px;margin:6px 0}
+.note{font-size:13px;color:var(--mute)}
 .src{color:var(--mute);font-size:14px;padding-top:6px;padding-bottom:40px}
 .src b{color:var(--ink)}
 @media print{.bar,button{display:none}.ans,.hint{display:block!important}body{background:#fff;color:#000}}
@@ -87,10 +88,8 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;background:var(--hl);padd
 <h3>자주 틀리는 부분</h3>
 <ul>
 <li><code>i</code> (X) / <code>I</code> (O)</li>
-<li><code>what q was written</code> (X) / <code>what it says on the cover</code> (O)</li>
 <li><code>told her buy</code> (X) / <code>told her to buy</code> (O)</li>
-<li><code>not have “diary”</code> (X) / <code>didn’t have “diary”</code> (O)</li>
-<li><code>when she get</code> (X) / <code>when she went out</code> (O)</li>
+<li><code>not have “diary”</code> (X) / <code>didn’t have “diary”</code> (O)<br><span class="note">부정은 <code>not</code>을 동사 앞에 그냥 붙이지 않고, 조동사 <code>didn’t</code> + 동사원형으로 씁니다. 엄마가 사러 간 건 지난 일이라 과거형 <code>didn’t</code>를 써요.</span></li>
 </ul>
 <div class="bar"><button onclick="toggleSummary()">요약본 닫기</button></div>
 </section>
